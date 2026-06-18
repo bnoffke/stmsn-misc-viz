@@ -46,6 +46,7 @@ def load_sites() -> duckdb.DuckDBPyRelation:
         FROM fact_sites
         WHERE parcel_year = (SELECT max(parcel_year) FROM fact_sites)
           AND total_taxes_per_sqft_lot IS NOT NULL
+          AND total_taxes_per_sqft_lot > 0
           AND json_extract_string(geom_4326_geojson, 'type') = 'Polygon'
         """
     ).df()
