@@ -1,10 +1,10 @@
-"""Screenshot taxes_per_sqft_3d.html for visual QA (requires `python -m http.server 8000` running)."""
+"""Screenshot a generated map HTML for visual QA (requires `python -m http.server 8000` running from the project root)."""
 
 import sys
 
 from playwright.sync_api import sync_playwright
 
-URL = sys.argv[1] if len(sys.argv) > 1 else "http://localhost:8000/taxes_per_sqft_3d.html"
+URL = sys.argv[1] if len(sys.argv) > 1 else "http://localhost:8000/general/taxes_per_sqft_3d.html"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "taxes_per_sqft_3d.png"
 
 with sync_playwright() as p:
