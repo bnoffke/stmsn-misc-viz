@@ -167,6 +167,9 @@ venv.bak/
 # mkdocs documentation
 /site
 
+# Generated pydeck/plotly map exports
+*.html
+
 # mypy
 .mypy_cache/
 .dmypy.json

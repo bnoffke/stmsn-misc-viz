@@ -1,0 +1,17 @@
+[project]
+name = "stmsn-misc-viz"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "duckdb>=1.5.4",
+    "matplotlib>=3.11.0",
+    "numpy>=2.4.6",
+    "pandas>=3.0.3",
+    "pydeck>=0.9.2",
+]
+
+[dependency-groups]
+dev = [
+    "playwright>=1.60.0",
+]
